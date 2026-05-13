@@ -4,7 +4,7 @@
 
 **Safe Rust bindings for the [butane](https://github.com/xenonpass/butane) cryptographic engine**
 
-[![GitHub stars](https://img.shields.io/github/stars/xenonpass/butane?style=flat&color=f5a623)](https://github.com/xenonpass/butane/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/xenonpass/ffi-rs?style=flat&color=f5a623)](https://github.com/xenonpass/butane/stargazers)
 ![Rust](https://img.shields.io/badge/rust-2024-orange?logo=rust)
 [![License](https://img.shields.io/badge/License-Apache%202.0-purple.svg)](LICENSE)
 [![Made with Neomake](https://img.shields.io/badge/Made%20with-Neomake-orange)](https://github.com/sinisterMage/neomake)
