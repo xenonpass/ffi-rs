@@ -1,0 +1,11 @@
+[advisories]
+unmaintained = "transitive"
+unsound = "transitive"
+yanked = "warn"
+
+[licenses]
+allow = ["Apache-2.0"]
+
+[bans]
+multiple-versions = "warn"
+wildcards = "warn"
