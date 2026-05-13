@@ -1,0 +1,12 @@
+[package]
+name = "btne-ffi-rs"
+version = "1.0.0"
+edition = "2024"
+description = "Rust FFI bindings for the butane cryptographic engine"
+license = "Apache-2.0"
+links = "butane"
+build = "build.rs"
+
+[lib]
+name = "btne_ffi"
+path = "src/lib.rs"
